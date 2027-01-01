@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#fff7e8">
+    <meta name="description" content="A colorful little adventure full of quizzes, learning challenges, and rewards.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='13' fill='%23ff8c56'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-size='28' fill='white'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+    <title>Bright Buddies — Learning Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Bright Buddies home" data-home>
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span data-i18n="brand">Bright Buddies</span>
+        </a>
+        <div class="topbar-tools">
+          <div class="language-switch" role="group" aria-label="Language">
+            <button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button>
+            <button type="button" class="language-button" data-language="ar" aria-pressed="false">عربي</button>
+          </div>
+          <div class="star-total" aria-label="Total stars">
+            <span aria-hidden="true">⭐</span>
+            <span id="star-total">0</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="screen welcome-screen is-visible" id="welcome-screen" aria-labelledby="welcome-title">
+          <div class="welcome-copy">
+            <span class="eyebrow" data-i18n="welcomeEyebrow">YOUR LITTLE BIG ADVENTURE</span>
+            <h1 id="welcome-title" data-i18n="welcomeTitle">Ready to learn<br>and shine?</h1>
+            <p data-i18n="welcomeBody">Explore a happy world of brain-boosting games, clever questions, and brilliant rewards!</p>
+            <button class="button button-primary button-large" type="button" data-go="profile">
+              <span data-i18n="startAdventure">Start my adventure</span><span aria-hidden="true">→</span>
+            </button>
+            <div class="welcome-note"><span aria-hidden="true">🛡️</span><span data-i18n="safeNote">A safe, happy place to learn and play</span></div>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <div class="sun-sparkle">✦</div>
+            <div class="art-cloud cloud-one"></div>
+            <div class="art-cloud cloud-two"></div>
+            <div class="art-rainbow"></div>
+            <div class="mascot mascot-main"><span>🦊</span></div>
+            <div class="mascot mascot-side mascot-bird"><span>🐤</span></div>
+            <div class="mascot mascot-side mascot-bear"><span>🐻</span></div>
+            <div class="floating-star star-one">★</div>
+            <div class="floating-star star-two">✦</div>
+            <div class="floating-star star-three">★</div>
+            <div class="art-caption"><span data-i18n="artCaption">Big ideas start with a little curiosity!</span> 💡</div>
+          </div>
+        </section>
+
+        <section class="screen profile-screen" id="profile-screen" aria-labelledby="profile-title" hidden>
+          <div class="section-heading">
+            <button type="button" class="back-button" data-go="welcome" aria-label="Go back">←</button>
+            <span class="eyebrow" data-i18n="stepOne">STEP 1 · MEET YOUR BUDDY</span>
+            <h1 id="profile-title" data-i18n="profileTitle">Who’s joining the fun?</h1>
+            <p data-i18n="profileBody">Pick a buddy and tell us your age so we can make your games just right.</p>
+          </div>
+          <div class="profile-form">
+            <label class="field-label" for="player-name" data-i18n="nameLabel">Your first name (optional)</label>
+            <input id="player-name" type="text" maxlength="16" autocomplete="given-name" data-i18n-placeholder="namePlaceholder" placeholder="What should we call you?">
+            <label class="field-label" for="player-age" data-i18n="ageLabel">How old are you?</label>
+            <select id="player-age">
+              <option value="5">5</option><option value="6">6</option><option value="7">7</option>
+              <option value="8" selected>8</option><option value="9">9</option><option value="10">10</option>
+              <option value="11">11</option><option value="12">12</option>
+            </select>
+            <span class="field-label buddy-label" data-i18n="buddyLabel">Choose your buddy</span>
+            <div class="buddy-grid" role="group" aria-label="Choose your buddy">
+              <button class="buddy-card is-selected" type="button" data-avatar="fox" aria-pressed="true">
+                <span class="buddy-picture fox-picture" aria-hidden="true">🦊</span><span class="buddy-name" data-i18n="foxBuddy">Finn the Fox</span>
+                <span class="buddy-tag" data-i18n="curious">curious</span>
+              </button>
+              <button class="buddy-card" type="button" data-avatar="girl" aria-pressed="false">
+                <span class="buddy-picture girl-picture" aria-hidden="true">👧🏽</span><span class="buddy-name" data-i18n="girlBuddy">Zara the Explorer</span>
+                <span class="buddy-tag" data-i18n="creative">creative</span>
+              </button>
+              <button class="buddy-card" type="button" data-avatar="boy" aria-pressed="false">
+                <span class="buddy-picture boy-picture" aria-hidden="true">👦🏽</span><span class="buddy-name" data-i18n="boyBuddy">Sami the Inventor</span>
+                <span class="buddy-tag" data-i18n="clever">clever</span>
+              </button>
+              <button class="buddy-card" type="button" data-avatar="cat" aria-pressed="false">
+                <span class="buddy-picture cat-picture" aria-hidden="true">🐱</span><span class="buddy-name" data-i18n="catBuddy">Luna the Cat</span>
+                <span class="buddy-tag" data-i18n="brave">brave</span>
+              </button>
+            </div>
+            <button class="button button-primary button-large continue-button" type="button" data-go="map">
+              <span data-i18n="meetBuddy">Let’s play!</span><span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="screen map-screen" id="map-screen" aria-labelledby="map-title" hidden>
+          <div class="map-topline">
+            <div>
+              <span class="eyebrow" data-i18n="stepTwo">STEP 2 · PICK A PATH</span>
+              <h1 id="map-title"><span data-i18n="hello">Hello</span>, <span id="player-greeting">friend</span>! <span id="greeting-avatar" aria-hidden="true">🦊</span></h1>
+              <p data-i18n="mapBody">Choose a world and collect stars as you go.</p>
+            </div>
+            <div class="level-pill"><span aria-hidden="true">🏆</span> <span data-i18n="yourStars">Your stars</span> <strong id="map-stars">0</strong></div>
+          </div>
+          <div class="world-grid">
+            <button class="world-card world-math" type="button" data-subject="math">
+              <span class="world-icon" aria-hidden="true">🔢</span>
+              <span class="world-title" data-i18n="mathTitle">Number Nook</span>
+              <span class="world-detail" data-i18n="mathDetail">Count, add &amp; subtract</span>
+              <span class="world-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="world-card world-words" type="button" data-subject="words">
+              <span class="world-icon" aria-hidden="true">📚</span>
+              <span class="world-title" data-i18n="wordsTitle">Word Garden</span>
+              <span class="world-detail" data-i18n="wordsDetail">Grow your word power</span>
+              <span class="world-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="world-card world-nature" type="button" data-subject="nature">
+              <span class="world-icon" aria-hidden="true">🌿</span>
+              <span class="world-title" data-i18n="natureTitle">Wonder Woods</span>
+              <span class="world-detail" data-i18n="natureDetail">Discover our amazing world</span>
+              <span class="world-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="world-card world-shapes" type="button" data-subject="shapes">
+              <span class="world-icon" aria-hidden="true">🎨</span>
+              <span class="world-title" data-i18n="shapesTitle">Color Cove</span>
+              <span class="world-detail" data-i18n="shapesDetail">Colors, shapes &amp; patterns</span>
+              <span class="world-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="map-footer"><span aria-hidden="true">✨</span> <span data-i18n="mapTip">Every try makes your brain stronger!</span></div>
+        </section>
+
+        <section class="screen quiz-screen" id="quiz-screen" aria-labelledby="quiz-title" hidden>
+          <div class="quiz-topline">
+            <button type="button" class="back-button" data-go="map" aria-label="Back to worlds">←</button>
+            <div class="quiz-world-name"><span id="quiz-world-icon" aria-hidden="true">🔢</span> <span id="quiz-world-title">Number Nook</span></div>
+            <div class="quiz-score"><span aria-hidden="true">⭐</span> <span id="quiz-score">0</span></div>
+          </div>
+          <div class="quiz-card">
+            <div class="progress-row">
+              <span id="question-count">1 / 5</span>
+              <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1"><span id="progress-fill"></span></div>
+              <span aria-hidden="true">✨</span>
+            </div>
+            <div class="question-content">
+              <span class="question-kicker" data-i18n="quickChallenge">QUICK CHALLENGE</span>
+              <h2 id="quiz-title">What is 2 + 3?</h2>
+              <div id="answer-list" class="answer-list" role="group" aria-label="Answer choices"></div>
+              <div id="answer-feedback" class="answer-feedback" aria-live="polite"></div>
+            </div>
+            <button id="next-question" class="button button-primary next-button" type="button" disabled>
+              <span data-i18n="checkAnswer">Choose an answer</span><span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <button type="button" class="quiet-link" data-go="map"><span aria-hidden="true">🗺️</span> <span data-i18n="backToWorlds">Back to worlds</span></button>
+        </section>
+
+        <section class="screen reward-screen" id="reward-screen" aria-labelledby="reward-title" hidden>
+          <div class="reward-card">
+            <div class="reward-sparkle" aria-hidden="true">✨</div>
+            <div class="reward-burst" aria-hidden="true"><span id="reward-avatar">🦊</span></div>
+            <span class="eyebrow" data-i18n="roundComplete">ADVENTURE COMPLETE</span>
+            <h1 id="reward-title" data-i18n="amazingWork">Amazing work!</h1>
+            <p id="reward-message">You did it!</p>
+            <div class="round-score"><span id="round-stars">⭐ ⭐ ⭐</span><strong id="round-points">30</strong><span data-i18n="pointsEarned">points earned</span></div>
+            <div id="badge-message" class="badge-message"><span aria-hidden="true">🏅</span> <span data-i18n="badgeEarned">You earned a Brainy Buddy badge!</span></div>
+            <div class="reward-actions">
+              <button id="play-again" class="button button-primary button-large" type="button"><span data-i18n="playAgain">Play another world</span><span aria-hidden="true">→</span></button>
+              <button class="button button-secondary" type="button" data-go="welcome"><span data-i18n="newPlayer">Welcome screen</span></button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer"><span data-i18n="footer">Made for curious minds, big and small.</span> <span aria-hidden="true">🌈</span></footer>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
